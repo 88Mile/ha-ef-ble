@@ -822,6 +822,20 @@ _SENSORS: Final[dict[str, SensorEntityDescription]] = {
     "battery_full_capacity": charge_capacity(
         enabled=False, entity_category=EntityCategory.DIAGNOSTIC
     ),
+    # STREAM Ultra
+    "battery_full_energy": energy_storage(
+        enabled=False, entity_category=EntityCategory.DIAGNOSTIC
+    ),
+    "battery_design_energy": energy_storage(
+        enabled=False, entity_category=EntityCategory.DIAGNOSTIC
+    ),
+    "min_cell_temperature": temperature(enabled=False),
+    "min_mos_temperature": temperature(
+        enabled=False, entity_category=EntityCategory.DIAGNOSTIC
+    ),
+    "max_mos_temperature": temperature(
+        enabled=False, entity_category=EntityCategory.DIAGNOSTIC
+    ),
     "battery_cycles": raw(
         enabled=False,
         state_class=SensorStateClass.TOTAL_INCREASING,
@@ -917,14 +931,14 @@ _SENSORS: Final[dict[str, SensorEntityDescription]] = {
         precision=2,
         translation_key="port_current",
         translation_placeholders={"name": "PV ({n})"},
-        indexed_range=range(1, 3),
+        indexed_range=range(1, 5),
         enabled=False,
     ),
     "pv_voltage_{n}": voltage(
         precision=1,
         translation_key="port_voltage",
         translation_placeholders={"name": "PV ({n})"},
-        indexed_range=range(1, 3),
+        indexed_range=range(1, 5),
         enabled=False,
     ),
     # Wave 2

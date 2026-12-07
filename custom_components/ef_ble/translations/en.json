@@ -347,6 +347,9 @@
       }
     },
     "binary_sensor": {
+      "battery_heating": {
+        "name": "Battery Heating"
+      },
       "channel_backup_is_ready": {
         "name": "Channel {channel} Backup Ready"
       },
@@ -739,6 +742,21 @@
       },
       "battery_cycles": {
         "name": "Charge Cycles"
+      },
+      "battery_full_energy": {
+        "name": "Full Energy"
+      },
+      "battery_design_energy": {
+        "name": "Design Energy"
+      },
+      "min_cell_temperature": {
+        "name": "Min Cell Temperature"
+      },
+      "min_mos_temperature": {
+        "name": "Min MOS Temperature"
+      },
+      "max_mos_temperature": {
+        "name": "Max MOS Temperature"
       },
       "engine_state": {
         "name": "Engine State",

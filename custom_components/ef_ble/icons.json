@@ -41,6 +41,12 @@
         "state": {
           "off": "mdi:alert-circle-outline"
         }
+      },
+      "battery_heating": {
+        "default": "mdi:heat-wave",
+        "state": {
+          "off": "mdi:snowflake-thermometer"
+        }
       }
     },
     "sensor": {
@@ -229,6 +235,21 @@
       },
       "battery_cycles": {
         "default": "mdi:counter"
+      },
+      "battery_full_energy": {
+        "default": "mdi:battery"
+      },
+      "battery_design_energy": {
+        "default": "mdi:battery-outline"
+      },
+      "min_cell_temperature": {
+        "default": "mdi:thermometer-low"
+      },
+      "min_mos_temperature": {
+        "default": "mdi:thermometer-low"
+      },
+      "max_mos_temperature": {
+        "default": "mdi:thermometer-high"
       }
     },
     "switch": {

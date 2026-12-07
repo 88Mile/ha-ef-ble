@@ -104,6 +104,12 @@ def battery_charging(
     )
 
 
+def heat(
+    key: str = "", *, enabled: bool = True, **kwargs: Unpack[_BinarySensorKwargs]
+) -> EcoflowBinarySensorEntityDescription:
+    return _make_desc(BinarySensorDeviceClass.HEAT, key, enabled=enabled, **kwargs)
+
+
 _shp2_channel_range = range(1, shp2.Device.NUM_OF_CHANNELS + 1)
 
 
@@ -202,6 +208,8 @@ _BINARY_SENSORS: Final[dict[str, BinarySensorEntityDescription]] = {
     "lv_solar_low_voltage": problem(
         enabled=False, entity_category=EntityCategory.DIAGNOSTIC
     ),
+    # STREAM Ultra
+    "battery_heating": heat(enabled=False, entity_category=EntityCategory.DIAGNOSTIC),
 }
 
 BINARY_SENSOR_TYPES: Final[dict[str, BinarySensorEntityDescription]] = (
